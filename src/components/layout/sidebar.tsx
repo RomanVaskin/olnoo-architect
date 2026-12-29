@@ -27,7 +27,7 @@ export function Sidebar() {
   return (
     <aside className="hidden w-[280px] shrink-0 flex-col border-r border-border bg-surface px-4 py-5 md:flex">
       <Link href="/" className="flex items-center px-2 py-2">
-        <Image src="/olnoo-logo.svg" alt="Architect OLNOO" width={100} height={43} priority className="h-auto w-[100px]" />
+        <Image src="/olnoo-logo.svg" alt="Architect OLNOO" width={100} height={17} priority className="h-auto w-[100px]" />
       </Link>
 
       <div className="mt-6 flex items-center gap-2 rounded-xl border border-border bg-surface px-3 py-2 text-sm text-ink-secondary">

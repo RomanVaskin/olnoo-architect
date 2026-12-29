@@ -32,7 +32,7 @@ export function MobileNav() {
         <div className="fixed inset-0 z-50 flex">
           <div className="flex w-72 flex-col bg-surface px-4 py-5">
             <div className="flex items-center justify-between px-2">
-              <Image src="/olnoo-logo.svg" alt="Architect OLNOO" width={88} height={37} className="h-auto w-[88px]" />
+              <Image src="/olnoo-logo.svg" alt="Architect OLNOO" width={88} height={15} className="h-auto w-[88px]" />
               <button
                 type="button"
                 onClick={() => setOpen(false)}
